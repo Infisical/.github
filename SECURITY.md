@@ -26,4 +26,4 @@ Security fixes ship in the latest release. Keep your Infisical components update
 
 ## General security contact
 
-For compliance documentation, security questionnaires, penetration-test reports and SOC 2 requests, use [security@infisical.com](mailto:security@infisical.com). That address is not a vulnerability intake channel.
+For compliance documentation, security questionnaires, penetration-test reports and SOC 2 requests, use [security@infisical.com](mailto:security@infisical.com). If you cannot report through Bugcrowd, for example because it is unavailable, you can also send a vulnerability report to that address. Email reports may take longer to triage, and they are not eligible for bounty payouts, which are made only through our private Bugcrowd program.
